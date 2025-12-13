@@ -1,74 +1,66 @@
-:root {
-    --bg: #0a0f1f;
-    --card: #12182b;
-    --accent: #4c8bff;
-    --accent-glow: #88aaff;
-    --text-main: #e8edff;
-    --text-dim: #9aa5c9;
-    --radius: 14px;
-    --shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
-}
-
+/* Global Styles */
 body {
-    margin: 0;
-    padding: 0;
-    background: var(--bg);
-    color: var(--text-main);
-    font-family: "Inter", sans-serif;
+    background-color: #0d1117;
+    color: #c9d1d9;
+    font-family: 'Courier New', Courier, monospace;
     display: flex;
     flex-direction: column;
     align-items: center;
-}
-
-.header {
-    width: 100%;
-    padding: 24px;
-    text-align: center;
-    background: var(--card);
-    box-shadow: var(--shadow);
-    border-bottom: 1px solid #1e253b;
-}
-
-.header h1 {
+    justify-content: center;
+    min-height: 100vh;
     margin: 0;
-    font-size: 32px;
-    color: var(--accent);
-    text-shadow: 0 0 10px var(--accent-glow);
 }
 
-.container {
-    margin-top: 40px;
-    width: 90%;
-    max-width: 900px;
-    background: var(--card);
-    padding: 30px;
-    border-radius: var(--radius);
-    box-shadow: var(--shadow);
+h1 {
+    color: #58a6ff;
+    text-shadow: 0 0 10px rgba(88, 166, 255, 0.5);
 }
 
-.btn {
-    display: inline-block;
-    padding: 12px 22px;
-    margin-top: 20px;
-    font-size: 16px;
-    border-radius: var(--radius);
+button {
+    background: #238636;
     color: white;
-    background: var(--accent);
-    text-decoration: none;
-    transition: 0.2s ease;
-}
-.btn:hover {
-    background: var(--accent-glow);
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: transform 0.2s, box-shadow 0.2s;
 }
 
-.footer {
-    margin-top: 50px;
-    color: var(--text-dim);
+button:hover {
+    background: #2ea043;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(46, 160, 67, 0.4);
+}
+
+.card {
+    border: 1px solid #30363d;
+    background: #161b22;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+    max-width: 400px;
+    width: 100%;
     text-align: center;
-    font-size: 14px;
 }
 
-.footer a {
-    color: var(--accent);
+a {
+    color: #58a6ff;
     text-decoration: none;
+    margin-top: 20px;
+    display: inline-block;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+pre {
+    text-align: left;
+    background: #000;
+    padding: 10px;
+    border-radius: 5px;
+    overflow-x: auto;
+    font-size: 12px;
+    color: #7ee787;
 }

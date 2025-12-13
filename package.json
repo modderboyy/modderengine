@@ -1,0 +1,16 @@
+{
+  "name": "modderengine",
+  "version": "4.2.0",
+  "description": "Secure Browser Runtime & Bundler with Django Support",
+  "main": "lib/builder.js",
+  "bin": {
+    "modderengine": "./bin/cli.js"
+  },
+  "dependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["security", "encryption", "django", "bundler", "static"],
+  "author": "ModderBoyy",
+  "license": "ISC"
+}

@@ -1,0 +1,6 @@
+{
+    "https://jsonplaceholder.typicode.com/users/1": {
+      "method": "GET",
+      "redirected_path": "/secure/get-user-data"
+    }
+  }
